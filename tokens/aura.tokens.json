@@ -1,6 +1,6 @@
 {
   "name": "AURA",
-  "version": "2026-11-26.1",
+  "version": "2026-11-28.1",
   "note": "The single source of the AURA look (Tron), shared by AURA.p, Glowcast and Streamer. Every leaf is { value, use }; 'derived' marks a value no app ships yet. Run `node build/build.mjs` after any change and bump `version`. Sizes in `type` and `space` are TV-canvas pixels (1920 x 1080 canvas, 1 = 1/1080 of screen height); `touchType` is in layout units (1px phone, 1.25px tablet); `typeRoles` are px (pt on iOS) for the phone app. Colors are oklch(L% C H [/ A%]) only: the native token generators parse exactly that form.",
   "defaultTheme": "tron-dark",
 
@@ -174,7 +174,9 @@
     "tileGap":    { "value": "24px", "use": "between tiles, across and down: posters, cards" },
     "chipGap":    { "value": "10px", "use": "between chips and logos, across and down" },
     "edgeY":      { "value": "60px", "use": "TV screen top and bottom margin (title-safe)" },
-    "edgeX":      { "value": "80px", "use": "TV screen side margins (title-safe)" }
+    "edgeX":      { "value": "80px", "use": "TV screen side margins (title-safe)" },
+    "titleLogoH": { "value": "150px", "use": "a title page's logo, drawn in place of its name: the tallest it may be (Streamer)" },
+    "titleLogoW": { "value": "640px", "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)" }
   },
 
   "shape": {

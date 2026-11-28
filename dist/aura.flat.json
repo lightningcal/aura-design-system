@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-26.1",
-  "header": "Generated from tokens/aura.tokens.json 2026-11-26.1 by build/build.mjs. Don't edit; change the tokens file.",
+  "version": "2026-11-28.1",
+  "header": "Generated from tokens/aura.tokens.json 2026-11-28.1 by build/build.mjs. Don't edit; change the tokens file.",
   "themes": {
     "tron-dark": {
       "color.bg": {
@@ -545,6 +545,16 @@
         "value": "80px",
         "css": "var(--edge-x)",
         "use": "TV screen side margins (title-safe)"
+      },
+      "space.titleLogoH": {
+        "value": "150px",
+        "css": "var(--title-logo-h)",
+        "use": "a title page's logo, drawn in place of its name: the tallest it may be (Streamer)"
+      },
+      "space.titleLogoW": {
+        "value": "640px",
+        "css": "var(--title-logo-w)",
+        "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)"
       },
       "shape.radius": {
         "value": "0px",
@@ -1251,6 +1261,16 @@
         "value": "80px",
         "css": "var(--edge-x)",
         "use": "TV screen side margins (title-safe)"
+      },
+      "space.titleLogoH": {
+        "value": "150px",
+        "css": "var(--title-logo-h)",
+        "use": "a title page's logo, drawn in place of its name: the tallest it may be (Streamer)"
+      },
+      "space.titleLogoW": {
+        "value": "640px",
+        "css": "var(--title-logo-w)",
+        "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)"
       },
       "shape.radius": {
         "value": "0px",
