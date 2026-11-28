@@ -24,4 +24,6 @@ AURA is the Tron design system shared by **AURA.p**, **Glowcast** and **Streamer
 - After a change: bump `version`, run `node build/build.mjs`, and commit the tokens and `dist/` together. The build fails on bad tokens or contrast below 4.5:1.
 - When a value changes, update DESIGN.md if it's quoted there.
 - Keep this repo about the system, not the apps' code: no app repo paths or branch names. The repo is public.
+- **Text files are LF**, on a Mac and a PC alike: `.gitattributes` makes Git store and check them out as LF whatever the computer's own settings. A script that writes a file writes `
+` (in Python, open with `newline=""`); never add CRLF.
 - `index.html` is the showcase and reads `dist/aura.css` + `dist/aura.tokens.js`. Open it after a change to look at the result.

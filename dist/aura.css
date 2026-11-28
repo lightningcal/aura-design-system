@@ -1,4 +1,4 @@
-/* Generated from tokens/aura.tokens.json 2026-11-28.1 by build/build.mjs. Don't edit; change the tokens file. */
+/* Generated from tokens/aura.tokens.json 2026-11-28.2 by build/build.mjs. Don't edit; change the tokens file. */
 /* Themes: :root is tron-dark; add .theme-tron-light to <html> for Tron Light. */
 :root,
 .theme-tron-dark {
@@ -165,6 +165,7 @@
   --focus-ms: 150ms;
   --banner-in-ms: 200ms;
   --scroll-ms: 200ms;
+  --row-scroll-ms: 450ms;
   --slide-ms: 240ms;
   --screen-fade-ms: 250ms;
   --banner-out-ms: 300ms;
