@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28.2",
-  "header": "Generated from tokens/aura.tokens.json 2026-11-28.2 by build/build.mjs. Don't edit; change the tokens file.",
+  "version": "2026-11-28.3",
+  "header": "Generated from tokens/aura.tokens.json 2026-11-28.3 by build/build.mjs. Don't edit; change the tokens file.",
   "themes": {
     "tron-dark": {
       "color.bg": {
@@ -620,6 +620,11 @@
         "value": "450ms",
         "css": "var(--row-scroll-ms)",
         "use": "a screen's rows gliding to bring the focused one into view, eased in and out (Streamer)"
+      },
+      "motion.imageInMs": {
+        "value": "200ms",
+        "css": "var(--image-in-ms)",
+        "use": "a picture fading in as it arrives from the network, in its own fixed box (Streamer)"
       },
       "motion.slideMs": {
         "value": "240ms",
@@ -1341,6 +1346,11 @@
         "value": "450ms",
         "css": "var(--row-scroll-ms)",
         "use": "a screen's rows gliding to bring the focused one into view, eased in and out (Streamer)"
+      },
+      "motion.imageInMs": {
+        "value": "200ms",
+        "css": "var(--image-in-ms)",
+        "use": "a picture fading in as it arrives from the network, in its own fixed box (Streamer)"
       },
       "motion.slideMs": {
         "value": "240ms",
