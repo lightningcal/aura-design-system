@@ -105,7 +105,7 @@ Two faces and no third: **Rajdhani** for everything that reads, **Share Tech Mon
 - `radius` 0 everywhere. The one exception is third-party logo artwork (service and network logos), which keeps its own rounding (22%) and gets no frame.
 - **Notches:** framed hero art carries L-shaped corner marks, `notchSize` 10 × `notchWeight` 2, in `focus`; a station card shows 8px ones (`notchCard`) while pressed or while its menu is open.
 - **Glow ladder:** `glowDim` (menus, dialogs) → `glow` (the focused item) → `glowHover`, the strong glow (a pressed primary control; pointer hover on the web). Hero art breathes between `glowArt` and `glowArtPulse` over 4s. Banners use `glowDanger` / `glowOk` / `glowInfo`.
-- Never a drop shadow for elevation. Text laid over pictures may take a soft dark `text-shadow` for legibility.
+- Never a drop shadow for elevation. Text laid over pictures may take the `textHalo` token, a soft halo with no offset, for legibility.
 
 ## 6. Motion
 

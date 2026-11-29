@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28.3",
-  "note": "AURA Tron Dark for TV apps, generated from the AURA design system (aura-design-system/tokens/aura.tokens.json 2026-11-28.3). Don't edit here; change AURA and rebuild. Type and space are in TV-canvas pixels: 1920 x 1080, so 1 is 1/1080 of the screen's height.",
+  "version": "2026-11-29.1",
+  "note": "AURA Tron Dark for TV apps, generated from the AURA design system (aura-design-system/tokens/aura.tokens.json 2026-11-29.1). Don't edit here; change AURA and rebuild. Type and space are in TV-canvas pixels: 1920 x 1080, so 1 is 1/1080 of the screen's height.",
   "color": {
     "ink": {
       "value": "oklch(6% 0.015 230)",
@@ -89,6 +89,10 @@
     "glowDim": {
       "value": "0 0 8px oklch(75% 0.18 198 / 30%), 0 0 20px oklch(75% 0.18 198 / 14%)",
       "use": "menus, dialogs, tooltips"
+    },
+    "textHalo": {
+      "value": "0 0 3px oklch(0% 0 0 / 90%), 0 0 12px oklch(0% 0 0 / 70%)",
+      "use": "text laid over a picture: a soft dark halo, no offset, so it stays readable on a bright one. Never for elevation"
     }
   },
   "motion": {

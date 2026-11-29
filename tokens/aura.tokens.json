@@ -1,6 +1,6 @@
 {
   "name": "AURA",
-  "version": "2026-11-28.3",
+  "version": "2026-11-29.1",
   "note": "The single source of the AURA look (Tron), shared by AURA.p, Glowcast and Streamer. Every leaf is { value, use }; 'derived' marks a value no app ships yet. Run `node build/build.mjs` after any change and bump `version`. Sizes in `type` and `space` are TV-canvas pixels (1920 x 1080 canvas, 1 = 1/1080 of screen height); `touchType` is in layout units (1px phone, 1.25px tablet); `typeRoles` are px (pt on iOS) for the phone app. Colors are oklch(L% C H [/ A%]) only: the native token generators parse exactly that form.",
   "defaultTheme": "tron-dark",
 
@@ -40,7 +40,8 @@
         "glowArtPulse": { "value": "0 0 12px oklch(75% 0.18 198 / 64%), 0 0 30px oklch(75% 0.18 198 / 26%)", "use": "hero artwork at the peak of its slow pulse" },
         "glowDanger":   { "value": "0 0 8px oklch(60% 0.22 330 / 40%), 0 0 24px oklch(60% 0.22 330 / 15%)",  "use": "error banner" },
         "glowOk":       { "value": "0 0 8px oklch(80% 0.16 165 / 40%), 0 0 24px oklch(80% 0.16 165 / 15%)",  "use": "success banner" },
-        "glowInfo":     { "value": "0 0 8px oklch(75% 0.18 198 / 40%), 0 0 24px oklch(75% 0.18 198 / 15%)",  "use": "info banner" }
+        "glowInfo":     { "value": "0 0 8px oklch(75% 0.18 198 / 40%), 0 0 24px oklch(75% 0.18 198 / 15%)",  "use": "info banner" },
+        "textHalo":     { "value": "0 0 3px oklch(0% 0 0 / 90%), 0 0 12px oklch(0% 0 0 / 70%)",          "use": "text laid over a picture: a soft dark halo, no offset, so it stays readable on a bright one. Never for elevation" }
       },
       "grid": {
         "gridLine": { "value": "none", "use": "no visible background grid on Tron Dark" }
@@ -82,7 +83,8 @@
         "glowArtPulse": { "value": "0 0 10px oklch(80% 0.17 213 / 58%), 0 0 22px oklch(80% 0.17 213 / 22%)", "use": "hero artwork at the peak of its pulse" },
         "glowDanger":   { "value": "0 0 12px oklch(66% 0.21 318 / 50%), 0 0 32px oklch(66% 0.21 318 / 18%)", "use": "error banner" },
         "glowOk":       { "value": "0 0 12px oklch(68% 0.15 155 / 45%), 0 0 32px oklch(68% 0.15 155 / 16%)", "use": "success banner" },
-        "glowInfo":     { "value": "0 0 12px oklch(80% 0.17 213 / 45%), 0 0 32px oklch(80% 0.17 213 / 16%)", "use": "info banner" }
+        "glowInfo":     { "value": "0 0 12px oklch(80% 0.17 213 / 45%), 0 0 32px oklch(80% 0.17 213 / 16%)", "use": "info banner" },
+        "textHalo":     { "value": "0 0 3px oklch(100% 0 0 / 90%), 0 0 12px oklch(100% 0 0 / 70%)",      "use": "text laid over a picture: a soft light halo, no offset, so it stays readable on a bright one. Never for elevation" }
       },
       "grid": {
         "gridLine": { "value": "oklch(28% 0.09 195 / 35%)", "use": "1px line of the visible background Grid, every gridSize" }

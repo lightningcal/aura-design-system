@@ -153,7 +153,7 @@ const tv = {
   note: `AURA Tron Dark for TV apps, generated from the AURA design system (aura-design-system/tokens/aura.tokens.json ${T.version}). Don't edit here; change AURA and rebuild. Type and space are in TV-canvas pixels: 1920 x 1080, so 1 is 1/1080 of the screen's height.`,
   color: { ink: D.color.ink, guide: D.color.bg, ...pick(D.color, ["panel", "row", "cell", "cellNow", "line", "lineStrong", "text", "soft", "muted", "mutedOnCell", "focus", "live", "ok", "warn", "danger"]) },
   font: pick(T.font, ["display", "mono"]),
-  glow: pick(D.glow, ["glow", "glowDim"]),
+  glow: pick(D.glow, ["glow", "glowDim", "textHalo"]),
   motion: pick(T.motion, ["focusMs", "bannerInMs", "bannerOutMs", "slideMs", "scrollMs", "rowScrollMs", "imageInMs", "screenFadeMs"]),
   type: T.type,
   space: T.space,
