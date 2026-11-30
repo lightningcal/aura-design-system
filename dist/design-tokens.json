@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29.1",
-  "note": "AURA Tron Dark for TV apps, generated from the AURA design system (aura-design-system/tokens/aura.tokens.json 2026-11-29.1). Don't edit here; change AURA and rebuild. Type and space are in TV-canvas pixels: 1920 x 1080, so 1 is 1/1080 of the screen's height.",
+  "version": "2026-11-30.1",
+  "note": "AURA Tron Dark for TV apps, generated from the AURA design system (aura-design-system/tokens/aura.tokens.json 2026-11-30.1). Don't edit here; change AURA and rebuild. Type and space are in TV-canvas pixels: 1920 x 1080, so 1 is 1/1080 of the screen's height.",
   "color": {
     "ink": {
       "value": "oklch(6% 0.015 230)",
@@ -315,6 +315,30 @@
     "titleLogoW": {
       "value": "640px",
       "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)"
+    },
+    "appTileW": {
+      "value": "332px",
+      "use": "an app's 16:9 banner tile in the home grid; five across span the screen between edgeX margins with tileGap (AURA Launcher)"
+    },
+    "appTileH": {
+      "value": "187px",
+      "use": "an app's 16:9 banner tile in the home grid (AURA Launcher)"
+    },
+    "shelfPosterW": {
+      "value": "230px",
+      "use": "a 2:3 poster on the home screen's top shelf; seven across span the five app tiles below (AURA Launcher)"
+    },
+    "shelfPosterH": {
+      "value": "345px",
+      "use": "a 2:3 poster on the home screen's top shelf (AURA Launcher)"
+    },
+    "shelfCardW": {
+      "value": "569px",
+      "use": "a 16:9 card on the home screen's top shelf; three across span the five app tiles below (AURA Launcher)"
+    },
+    "shelfCardH": {
+      "value": "320px",
+      "use": "a 16:9 card on the home screen's top shelf (AURA Launcher)"
     }
   },
   "touchType": {

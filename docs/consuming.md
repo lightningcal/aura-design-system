@@ -9,7 +9,7 @@ AURA is a folder of files, not a package: an app reads the generated files from 
 | `tokens/aura.tokens.json` | Source of truth | Edit this, nothing else |
 | `dist/aura.css` | Any web view | Every token as a CSS variable; `:root` is Tron Dark, `.theme-tron-light` on `<html>` switches |
 | `dist/aura-compat.css` | Name map | Each app's current variable names (`--guide`, `--accent`, `--text-dim`, `--border-dim` ...) as aliases of AURA's. A web app can load it after `aura.css`; AURA.p reads it as the map for its Swift token names |
-| `dist/design-tokens.json` | Glowcast, Streamer | Drop-in for their own `design-tokens.json`: the same shape and keys their server and TV builds read. Tron Dark |
+| `dist/design-tokens.json` | Glowcast, Streamer, AURA Launcher | Drop-in for their own `design-tokens.json`: the same shape and keys their server and TV builds read. Tron Dark |
 | `dist/aura.flat.json` | Agents, scripts, native code | Every token per theme, resolved, with sRGB `hex` and its CSS variable name |
 | `dist/aura.tokens.js` | The showcase page | `window.AURA` |
 | `docs/contrast.md` | Review | Contrast table, regenerated each build |
@@ -30,6 +30,8 @@ AURA doesn't ship font files. Web: Google Fonts `Rajdhani:wght@300;400;500;600;7
 ## Per app
 
 **Glowcast and Streamer (web, Google TV, Apple TV).** Replace the token file the server embeds with `dist/design-tokens.json` (copy it in as part of the build, or embed it from the AURA checkout). The server keeps generating `/tokens.css` from it, and both TV builds keep generating `Tokens.kt` / `Tokens.swift`: no code change. Their web CSS keeps its current names (`--guide`, `--display`, `--mono`) because their server generates those from this file.
+
+**AURA Launcher (Google TV).** Reads `dist/design-tokens.json` from an AURA checkout at build time and generates `Tokens.kt` from it, the same way as Streamer's Google TV build. Its tile and shelf sizes are the `appTile*`, `shelfPoster*` and `shelfCard*` space tokens.
 
 **AURA.p (native Swift, iPhone and iPad).** It has no CSS: its Swift token file holds the Tron Dark and Tron Light values under their CSS-style names (`--accent`, `--bg-panel` ...). Take the values from `dist/aura.flat.json`; [`dist/aura-compat.css`](../dist/aura-compat.css) is the name map from AURA's names to AURA.p's (`--accent` ← `focus`, `--bg-panel` ← `panel`, `--text-dim` ← `muted`, `--border-dim` ← `line` ...). AURA.p paints OKLCH colors in Display P3, so its cyan is a little more vivid than the TV apps', which clip to sRGB.
 

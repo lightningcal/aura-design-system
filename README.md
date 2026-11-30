@@ -5,6 +5,7 @@
 - **AURA.p**: Pandora client for iPhone and iPad (native Swift)
 - **Glowcast**: live TV channels for web, Google TV and Apple TV
 - **Streamer**: on-demand player for web, Google TV and Apple TV
+- **AURA Launcher**: home screen for Google TV boxes (an app grid under a top shelf of the apps' own rows)
 
 Open **[index.html](index.html)** in a browser to see the whole system: colors, type, space, glow, motion and every component, in both themes.
 
@@ -26,7 +27,7 @@ AGENTS.md                 guide for coding agents
 
 | Theme | Class on `<html>` | Used by |
 |---|---|---|
-| Tron Dark (default) | none, or `.theme-tron-dark` | all three apps |
+| Tron Dark (default) | none, or `.theme-tron-dark` | all four apps |
 | Tron Light | `.theme-tron-light` | AURA.p |
 
 ## Use it

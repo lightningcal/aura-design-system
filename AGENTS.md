@@ -1,6 +1,6 @@
 # AURA design system: agent guide
 
-AURA is the Tron design system shared by **AURA.p**, **Glowcast** and **Streamer**. This repo holds the tokens, the art direction, and a showcase. It holds no app code.
+AURA is the Tron design system shared by **AURA.p**, **Glowcast**, **Streamer** and **AURA Launcher**. This repo holds the tokens, the art direction, and a showcase. It holds no app code.
 
 ## Read in this order
 

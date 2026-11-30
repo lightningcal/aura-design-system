@@ -1,7 +1,7 @@
 {
   "name": "AURA",
-  "version": "2026-11-29.1",
-  "note": "The single source of the AURA look (Tron), shared by AURA.p, Glowcast and Streamer. Every leaf is { value, use }; 'derived' marks a value no app ships yet. Run `node build/build.mjs` after any change and bump `version`. Sizes in `type` and `space` are TV-canvas pixels (1920 x 1080 canvas, 1 = 1/1080 of screen height); `touchType` is in layout units (1px phone, 1.25px tablet); `typeRoles` are px (pt on iOS) for the phone app. Colors are oklch(L% C H [/ A%]) only: the native token generators parse exactly that form.",
+  "version": "2026-11-30.1",
+  "note": "The single source of the AURA look (Tron), shared by AURA.p, Glowcast, Streamer and AURA Launcher. Every leaf is { value, use }; 'derived' marks a value no app ships yet. Run `node build/build.mjs` after any change and bump `version`. Sizes in `type` and `space` are TV-canvas pixels (1920 x 1080 canvas, 1 = 1/1080 of screen height); `touchType` is in layout units (1px phone, 1.25px tablet); `typeRoles` are px (pt on iOS) for the phone app. Colors are oklch(L% C H [/ A%]) only: the native token generators parse exactly that form.",
   "defaultTheme": "tron-dark",
 
   "themes": {
@@ -178,7 +178,13 @@
     "edgeY":      { "value": "60px", "use": "TV screen top and bottom margin (title-safe)" },
     "edgeX":      { "value": "80px", "use": "TV screen side margins (title-safe)" },
     "titleLogoH": { "value": "150px", "use": "a title page's logo, drawn in place of its name: the tallest it may be (Streamer)" },
-    "titleLogoW": { "value": "640px", "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)" }
+    "titleLogoW": { "value": "640px", "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)" },
+    "appTileW":   { "value": "332px", "use": "an app's 16:9 banner tile in the home grid; five across span the screen between edgeX margins with tileGap (AURA Launcher)" },
+    "appTileH":   { "value": "187px", "use": "an app's 16:9 banner tile in the home grid (AURA Launcher)" },
+    "shelfPosterW": { "value": "230px", "use": "a 2:3 poster on the home screen's top shelf; seven across span the five app tiles below (AURA Launcher)" },
+    "shelfPosterH": { "value": "345px", "use": "a 2:3 poster on the home screen's top shelf (AURA Launcher)" },
+    "shelfCardW": { "value": "569px", "use": "a 16:9 card on the home screen's top shelf; three across span the five app tiles below (AURA Launcher)" },
+    "shelfCardH": { "value": "320px", "use": "a 16:9 card on the home screen's top shelf (AURA Launcher)" }
   },
 
   "shape": {

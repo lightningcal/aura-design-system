@@ -1,4 +1,4 @@
-/* Generated from tokens/aura.tokens.json 2026-11-29.1 by build/build.mjs. Don't edit; change the tokens file. */
+/* Generated from tokens/aura.tokens.json 2026-11-30.1 by build/build.mjs. Don't edit; change the tokens file. */
 /* Themes: :root is tron-dark; add .theme-tron-light to <html> for Tron Light. */
 :root,
 .theme-tron-dark {
@@ -155,6 +155,12 @@
   --edge-x: 80px;
   --title-logo-h: 150px;
   --title-logo-w: 640px;
+  --app-tile-w: 332px;
+  --app-tile-h: 187px;
+  --shelf-poster-w: 230px;
+  --shelf-poster-h: 345px;
+  --shelf-card-w: 569px;
+  --shelf-card-h: 320px;
   --radius: 0px;
   --notch-size: 10px;
   --notch-card: 8px;

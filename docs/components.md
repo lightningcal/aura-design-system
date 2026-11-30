@@ -55,6 +55,16 @@ The building blocks every AURA app is made of, described in tokens. Class names 
 - Text over a picture sits on a fade to the void at the bottom (and top for corner labels), with a soft dark text-shadow.
 - Gaps: `tileGap` across and down.
 
+## Home screen (AURA Launcher)
+
+The Apple TV layout in AURA's look: a top shelf of the focused app's own rows over a grid of app tiles.
+
+- **App tile:** the app's 16:9 banner, `appTileW` × `appTileH`, cropped to fill on a `panel` fill; an app with no banner shows its icon over its name as a label (`t4`, `soft`). Five across with `tileGap`. Focused: grows by the `card` focus scale, `glow` and a 3px `focus` ring (`ring`). Only the focused tile's name shows, under it, as a label (`t6`, `text`).
+- **Move mode:** the focused tile carries its own hint in place of its name, `◀ ▶ ▲ ▼  MOVE · SELECT TO DROP`; arrows move the tile, select drops it.
+- **Top shelf:** a `panel` band from the screen's top to just above the grid, leaving `sectionGap` so a focused tile grows clear of it. Its background is the Grid even in Tron Dark: `line` at 35% every 48px (two `gridSize` cells), with a 2px `line` along its foot. Rows start at `edgeY` with no headline; each row's heading (`t8`, semibold, `soft`, upper case, 0.1em) runs on over the cards after it.
+- **Shelf cards:** 2:3 posters `shelfPosterW` × `shelfPosterH` growing by `card`; 16:9 cards `shelfCardW` × `shelfCardH` growing by `item`, since the larger `card` scale would close the gap between such wide cards. A 16:9 card and a Continue watching card carry their title (`t5`, semibold) and episode (mono `t2`, `soft`) on the picture's fade to the void (bottom 45%, `bg` at 90%) with the soft text-shadow. Continue watching's progress line sits inside the picture, `s8` from its edges: an `s4` track of `text` at 15% on `bg` at 70%, the watched part `focus` with `glow`. Titles keep the same baseline with the bar or without it. A card whose picture can't load isn't shown.
+- **Empty shelf:** for an app that publishes no rows: its banner framed as hero art with notches (`notchSize` × `notchWeight` in `focus`, 8px outside the frame), then `sectionGap`, its name as a light title (`t15`, 0.05em) and the readout `SELECT TO OPEN` (mono `t5`, `muted`).
+
 ## Station card (AURA.p)
 
 - Grid of 2 columns (3 from 600pt wide, 4 from 1200pt), `panel` fill, 1:1 art.

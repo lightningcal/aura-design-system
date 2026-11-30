@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29.1",
-  "header": "Generated from tokens/aura.tokens.json 2026-11-29.1 by build/build.mjs. Don't edit; change the tokens file.",
+  "version": "2026-11-30.1",
+  "header": "Generated from tokens/aura.tokens.json 2026-11-30.1 by build/build.mjs. Don't edit; change the tokens file.",
   "themes": {
     "tron-dark": {
       "color.bg": {
@@ -560,6 +560,36 @@
         "value": "640px",
         "css": "var(--title-logo-w)",
         "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)"
+      },
+      "space.appTileW": {
+        "value": "332px",
+        "css": "var(--app-tile-w)",
+        "use": "an app's 16:9 banner tile in the home grid; five across span the screen between edgeX margins with tileGap (AURA Launcher)"
+      },
+      "space.appTileH": {
+        "value": "187px",
+        "css": "var(--app-tile-h)",
+        "use": "an app's 16:9 banner tile in the home grid (AURA Launcher)"
+      },
+      "space.shelfPosterW": {
+        "value": "230px",
+        "css": "var(--shelf-poster-w)",
+        "use": "a 2:3 poster on the home screen's top shelf; seven across span the five app tiles below (AURA Launcher)"
+      },
+      "space.shelfPosterH": {
+        "value": "345px",
+        "css": "var(--shelf-poster-h)",
+        "use": "a 2:3 poster on the home screen's top shelf (AURA Launcher)"
+      },
+      "space.shelfCardW": {
+        "value": "569px",
+        "css": "var(--shelf-card-w)",
+        "use": "a 16:9 card on the home screen's top shelf; three across span the five app tiles below (AURA Launcher)"
+      },
+      "space.shelfCardH": {
+        "value": "320px",
+        "css": "var(--shelf-card-h)",
+        "use": "a 16:9 card on the home screen's top shelf (AURA Launcher)"
       },
       "shape.radius": {
         "value": "0px",
@@ -1291,6 +1321,36 @@
         "value": "640px",
         "css": "var(--title-logo-w)",
         "use": "a title page's logo, drawn in place of its name: the widest it may be (Streamer)"
+      },
+      "space.appTileW": {
+        "value": "332px",
+        "css": "var(--app-tile-w)",
+        "use": "an app's 16:9 banner tile in the home grid; five across span the screen between edgeX margins with tileGap (AURA Launcher)"
+      },
+      "space.appTileH": {
+        "value": "187px",
+        "css": "var(--app-tile-h)",
+        "use": "an app's 16:9 banner tile in the home grid (AURA Launcher)"
+      },
+      "space.shelfPosterW": {
+        "value": "230px",
+        "css": "var(--shelf-poster-w)",
+        "use": "a 2:3 poster on the home screen's top shelf; seven across span the five app tiles below (AURA Launcher)"
+      },
+      "space.shelfPosterH": {
+        "value": "345px",
+        "css": "var(--shelf-poster-h)",
+        "use": "a 2:3 poster on the home screen's top shelf (AURA Launcher)"
+      },
+      "space.shelfCardW": {
+        "value": "569px",
+        "css": "var(--shelf-card-w)",
+        "use": "a 16:9 card on the home screen's top shelf; three across span the five app tiles below (AURA Launcher)"
+      },
+      "space.shelfCardH": {
+        "value": "320px",
+        "css": "var(--shelf-card-h)",
+        "use": "a 16:9 card on the home screen's top shelf (AURA Launcher)"
       },
       "shape.radius": {
         "value": "0px",

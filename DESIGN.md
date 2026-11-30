@@ -1,6 +1,6 @@
 ---
 name: AURA
-description: Tron design system shared by AURA.p, Glowcast and Streamer. Cyan glow on a near-black void; square, flat, uppercase; focus is the only thing that glows.
+description: Tron design system shared by AURA.p, Glowcast, Streamer and AURA Launcher. Cyan glow on a near-black void; square, flat, uppercase; focus is the only thing that glows.
 version: 2026-11-25.1
 tokens: tokens/aura.tokens.json
 themes:
@@ -43,13 +43,14 @@ elevation:
 
 **The Arcade Terminal.** A 1982 mainframe interface built for 2026: direct, geometric, uncompromising. Surfaces are void. Things you can act on glow cyan. Corners are square, labels are upper case and widely spaced, numbers are monospaced readouts. Pictures, whether album art, posters or stills, are the hero, framed with precision and never buried in chrome.
 
-AURA is one system for three products:
+AURA is one system for four products:
 
 | App | What it is | Platforms | Themes |
 |---|---|---|---|
 | **AURA.p** | Pandora client | Native Swift for iPhone and iPad | Tron Dark, Tron Light |
 | **Glowcast** | Live TV channels from a Plex library | Web (TV canvas + touch), Google TV, Apple TV | Tron Dark |
 | **Streamer** | On-demand catalogue player | Web (TV canvas), Google TV, Apple TV | Tron Dark |
+| **AURA Launcher** | Home screen: app grid under a top shelf of the apps' own rows | Google TV | Tron Dark |
 
 Values live in [tokens/aura.tokens.json](tokens/aura.tokens.json). This file is the *why* and the *rules*; [docs/components.md](docs/components.md) is the anatomy of each building block; [docs/consuming.md](docs/consuming.md) is how each platform loads the tokens.
 
@@ -98,6 +99,7 @@ Two faces and no third: **Rajdhani** for everything that reads, **Share Tech Mon
 - TV space steps `s1`–`s16` (2–77 canvas px). AURA.p's `xs/sm/md/lg` are `s2/s4/s8/s10` (4/8/16/24).
 - **Five gaps** set the rhythm between things: `sectionGap` 46, `headingGap` 12, `buttonGap` 24, `tileGap` 24, `chipGap` 10. Lines inside one thing keep their own small steps.
 - TV screens keep `edgeX` 80 / `edgeY` 60 title-safe margins.
+- A home grid lines up across its rows: five app tiles (`appTileW` 332) fill the width between the margins with `tileGap`, and the top shelf above spans the same width with seven posters (`shelfPosterW` 230) or three 16:9 cards (`shelfCardW` 569).
 - Leave room for focus: a focused item grows (1.02–1.07) and glows, so lists are padded and gaps sized so it never touches a neighbour or the text around it.
 
 ## 5. Shape and elevation
